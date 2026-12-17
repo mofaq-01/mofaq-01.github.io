@@ -9,41 +9,40 @@ redirect_from:
 
 ## Profile
 
-Senior Software Engineer at Red Hat and former IBM Data Scientist with more than seven years of experience in applied artificial intelligence, natural language processing, data engineering, software containerization, and cloud native systems.
+Senior Software Engineer at Red Hat and former IBM Data Scientist with more than seven years of experience in applied artificial intelligence, natural language processing, data engineering, software containerization, and cloud-native systems.
 
-I work with machine learning, natural language processing, Python, data analytics, IBM Watson, TensorFlow, GenAI, software containerization, automation, and cloud native systems. I have delivered hands on technical workshops and chaired sessions at IEEE, university, and industry events.
+I work with machine learning, natural language processing, Python, data analytics, IBM Watson, TensorFlow, GenAI, software containerization, automation, and cloud-native systems. I have delivered hands-on technical workshops and chaired sessions at IEEE, university, and industry events.
 
-I hold an **M.S. in Computer Science** from the School of Engineering and Computer Science at the Catholic University of America in Washington, D.C., United States, with a GPA of 3.85/4.00, and a **B.S. in Computer Science** from Taif University. I also have industry experience as an R&D software engineer at IBM and Red Hat.
+I hold an **M.S. in Computer Science** from the School of Engineering at The Catholic University of America in Washington, D.C., United States, with a GPA of 3.85/4.00, and a **B.S. in Computer Science** from Taif University.
 
 ## Experience
 
 ### Red Hat Middle East
 
 **Senior Software Engineer, Red Hat Services Delivery**  
-2021 – Present
+Aug 2021 – Present
 
-- Designed and configured GPU computing environments for generative AI workloads, provisioning cloud based, container orchestrated cluster, with up to 10 GPUs per node, and supported application and infrastructure teams in deploying them.
+- Designed and configured GPU computing environments for generative AI workloads, provisioning cloud-based, container-orchestrated clusters with up to 10 GPUs per node, and supported application and infrastructure teams in deploying them.
 - Supported the deployment of an integrated data and AI platform across hybrid cloud environments, including its data integration components.
-- Delivered the architecture, implementation, and operation of container orchestration platforms for enterprise clients in the banking and telecommunications, applying requirements suited to each environment.
-- Performed cluster upgrades, troubleshooting, capacity planning, and performance analysis across enterprise production, disaster recovery environments while providing operational support and coordinating with vendor engineering team.
-- Automated how containerized software moves from build to deployment by connecting continuous integration and delivery pipelines to cluster management. Also set up offline distribution of container images with image security and software supply chain controls.
+- Delivered the architecture, implementation, and operation of container orchestration platforms for enterprise clients in the banking and telecommunications sectors, tailored to each environment's requirements.
+- Performed cluster upgrades, troubleshooting, capacity planning, and performance analysis across production and disaster recovery environments, providing operational support and coordinating with vendor engineering teams.
+- Automated the path of containerized software from build to deployment by connecting CI/CD pipelines to cluster management, and set up offline distribution of container images with image security and software supply chain controls.
 - Authored reference architectures and engagement reports documenting design decisions, implementation approaches, and delivery considerations across project phases.
 
 ### IBM Middle East
 
 **Data Scientist, IBM Data and AI Consulting**  
-2019 – 2021
+May 2019 – Aug 2021
 
-- Trained dialogue systems and trained Watson Assistant chatbots for applications across healthcare, telecommunications, and other sectors, including a patient inquiry chatbot for the Ministry of Health, by implementing intents, entities, dialogue flows, and test scenarios.
-- Constructed a research corpus from approximately 158,000 scholarly articles, writing Python pipelines to extract full text and metadata from large nested JSON datasets, and prepared 9,120 articles for natural language processing analysis.
-- Trained question answering models to assess the relevance of those articles, which improved the precision of scholarly information retrieval.
+- Designed and trained Watson Assistant dialogue systems for healthcare, telecommunications, and other sectors, including an Arabic-language patient inquiry chatbot for the Ministry of Health, by implementing intents, entities, dialogue flows, and test scenarios.
+- Constructed a research corpus from approximately 158,000 medical research papers, writing Python pipelines to extract full text and metadata from large nested JSON datasets, and prepared 9,120 articles for natural language processing analysis.
+- Trained question answering models to assess the relevance of those articles, improving the precision of scholarly information retrieval for a COVID-19 research assistant built on IBM Watson Discovery.
 - Processed and organized large datasets using Python, Pandas, NumPy, and regular expressions to extract relevant information from unstructured text.
-- Analyzed and visualized large datasets to identify patterns.
-- Presented findings to a multidisciplinary team.
+- Analyzed and visualized the results to identify patterns and presented findings to a multidisciplinary team.
 
 ## Research interests
 
-Computational linguistics; Arabic natural language processing; semantic modelling; contextual analysis; information extraction; text classification; and argument analysis.
+Arabic natural language processing; large language models (LLMs); grounded question answering; claim verification and hallucination detection; argument mining; computational linguistics; information extraction; semantic and contextual analysis.
 
 ## Core competencies
 
@@ -51,11 +50,11 @@ Computational linguistics; Arabic natural language processing; semantic modellin
   <tbody>
     <tr>
       <td><strong>Arabic NLP</strong></td>
-      <td>Arabic natural language processing and computational linguistics; semantic and contextual analysis; information extraction (named entity recognition, semantic role labeling); topic modeling with LDA; argument mining; transformer based Arabic language models (AraBERT, CAMeLBERT); Arabic morphological analysis; OCR; question answering and information retrieval; dialogue system design; IBM Watson</td>
+      <td>Arabic natural language processing and computational linguistics; semantic and contextual analysis; information extraction (named entity recognition, semantic role labeling); topic modeling with LDA; argument mining; transformer-based Arabic language models (AraBERT, CAMeLBERT); Arabic morphological analysis; OCR; question answering and information retrieval; dialogue system design; IBM Watson; Farasa; CAMeL Tools</td>
     </tr>
     <tr>
       <td><strong>Machine Learning and Data Methods</strong></td>
-      <td>Neural networks; deep learning with TensorFlow on GPUs; large language models (LLMs); model evaluation; experimental evaluation and performance analysis; Python; Pandas, NumPy; regular expressions; large scale text processing</td>
+      <td>Neural networks; deep learning with TensorFlow on GPUs; large language models (LLMs); model evaluation; experimental evaluation and performance analysis; Python; Pandas, NumPy; regular expressions; large-scale text processing</td>
     </tr>
     <tr>
       <td><strong>Linux</strong></td>
