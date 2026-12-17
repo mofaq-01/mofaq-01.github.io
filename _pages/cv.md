@@ -9,9 +9,9 @@ redirect_from:
 
 ## Profile
 
-Senior Software Engineer at Red Hat and former IBM Data Scientist with more than seven years of experience in applied artificial intelligence, natural language processing, data engineering, software containerization, and cloud-native systems.
+Senior Software Engineer at Red Hat and former IBM Data Scientist with more than seven years of experience in applied artificial intelligence, natural language processing, data engineering, software containerization, and cloud native systems.
 
-I work with machine learning, natural language processing, Python, data analytics, IBM Watson, TensorFlow, GenAI, software containerization, automation, and cloud-native systems. I have delivered hands-on technical workshops and chaired sessions at IEEE, university, and industry events.
+I work with machine learning, natural language processing, Python, data analytics, IBM Watson, TensorFlow, GenAI, software containerization, automation, and cloud native systems. I have delivered hands on technical workshops and chaired sessions at IEEE, university, and industry events.
 
 I hold an **M.S. in Computer Science** from the School of Engineering at The Catholic University of America in Washington, D.C., United States, with a GPA of 3.85/4.00, and a **B.S. in Computer Science** from Taif University.
 
