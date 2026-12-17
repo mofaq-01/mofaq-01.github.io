@@ -35,7 +35,7 @@ Aug 2021 – Present
 May 2019 – Aug 2021
 
 - Designed and trained Watson Assistant dialogue systems for healthcare, telecommunications, and other sectors, including an Arabic-language patient inquiry chatbot for the Ministry of Health, by implementing intents, entities, dialogue flows, and test scenarios.
-- Constructed a research corpus from approximately 158,000 medical research papers, writing Python pipelines to extract full text and metadata from large nested JSON datasets, and prepared 9,120 articles for natural language processing analysis.
+- Constructed a research corpus from approximately 158,000 medical research articles, writing Python pipelines to extract full text and metadata from large nested JSON datasets, and prepared 9,120 articles for natural language processing analysis.
 - Trained question answering models to assess the relevance of those articles, improving the precision of scholarly information retrieval for a COVID-19 research assistant built on IBM Watson Discovery.
 - Processed and organized large datasets using Python, Pandas, NumPy, and regular expressions to extract relevant information from unstructured text.
 - Analyzed and visualized the results to identify patterns and presented findings to a multidisciplinary team.
